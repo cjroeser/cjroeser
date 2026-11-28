@@ -19,27 +19,27 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-TypeScript               2 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
-Vue                      1 hr 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
-sh                       1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-JavaScript               1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-Markdown                 59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+TypeScript               2 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.52 % 
+Vue                      1 hr 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
+sh                       1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
+JavaScript               1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+Other                    1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 50 mins       █████████████░░░░░░░░░░░░   50.10 % 
-Codex Vscode             3 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   28.93 % 
-Zsh                      1 hr 44 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
-Claude Code              42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+VS Code                  6 hrs 12 mins       █████████████░░░░░░░░░░░░   50.90 % 
+Codex Vscode             3 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.68 % 
+Zsh                      1 hr 44 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+Claude Code              52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
 
 🐱‍💻 Projects: 
-RackManage               3 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   26.30 % 
-VelocityMail             1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-RackManage-Firebase      1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-RackManage-Cloudflare    1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
-agent                    55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
+RackManage               3 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   25.17 % 
+VelocityMail             1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
+RackManage-Firebase      1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
+RackManage-Cloudflare    1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
+agent                    55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
 
 💻 Operating System: 
-Mac                      11 hrs 40 mins      █████████████████████████   100.00 % 
+Mac                      12 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
