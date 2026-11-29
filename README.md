@@ -19,27 +19,26 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-TypeScript               2 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.52 % 
-Vue                      1 hr 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
-sh                       1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-JavaScript               1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
-Other                    1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
+CSV                      53 mins             ██████████░░░░░░░░░░░░░░░   39.58 % 
+Other                    33 mins             ██████░░░░░░░░░░░░░░░░░░░   24.63 % 
+PowerShell               18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Markdown                 14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
+JavaScript               11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 12 mins       █████████████░░░░░░░░░░░░   50.90 % 
-Codex Vscode             3 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.68 % 
-Zsh                      1 hr 44 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
-Claude Code              52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
+VS Code                  1 hr 22 mins        ███████████████░░░░░░░░░░   60.77 % 
+Claude Code              52 mins             ██████████░░░░░░░░░░░░░░░   38.70 % 
+Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 🐱‍💻 Projects: 
-RackManage               3 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   25.17 % 
-VelocityMail             1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-RackManage-Firebase      1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
-RackManage-Cloudflare    1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-agent                    55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+Purple Mode 55           1 hr 17 mins        ██████████████░░░░░░░░░░░   56.81 % 
+Odd Night 57             21 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
+Solitary Dawn 45         20 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
+sre-ops-quickbase-tools  6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
+croeser                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
 
 💻 Operating System: 
-Mac                      12 hrs 11 mins      █████████████████████████   100.00 % 
+Mac                      2 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
