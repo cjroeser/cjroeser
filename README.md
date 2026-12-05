@@ -19,26 +19,26 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-CSV                      49 mins             █████████░░░░░░░░░░░░░░░░   36.93 % 
-SQL                      30 mins             ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
-JavaScript               25 mins             █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
-Other                    15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
-TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+CSV                      38 mins             ██████████░░░░░░░░░░░░░░░   39.28 % 
+SQL                      30 mins             ████████░░░░░░░░░░░░░░░░░   30.92 % 
+JavaScript               14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
+TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
+Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
 
 🔥 Editors: 
-VS Code                  1 hr 57 mins        ██████████████████████░░░   87.31 % 
-Claude Code              16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+VS Code                  1 hr 32 mins        ███████████████████████░░   93.32 % 
+Claude Code              5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 🐱‍💻 Projects: 
-Purple Mode 55           1 hr 42 mins        ███████████████████░░░░░░   76.54 % 
-Solitary Dawn 45         10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-Untitled (Workspace)     8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
-sre-ops-quickbase-tools  6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
-croeser                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
+Purple Mode 55           1 hr 17 mins        ████████████████████░░░░░   78.62 % 
+Untitled (Workspace)     8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
+sre-ops-quickbase-tools  6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
+Solitary Dawn 45         5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+Long Unit 5              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 
 💻 Operating System: 
-Mac                      2 hrs 14 mins       █████████████████████████   100.00 % 
+Mac                      1 hr 38 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
