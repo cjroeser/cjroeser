@@ -19,27 +19,27 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-TypeScript               41 mins             ██████████░░░░░░░░░░░░░░░   40.01 % 
-SQL                      30 mins             ███████░░░░░░░░░░░░░░░░░░   29.77 % 
-JavaScript               14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
-sh                       10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
+PowerShell               32 mins             ██████░░░░░░░░░░░░░░░░░░░   24.85 % 
+SQL                      30 mins             ██████░░░░░░░░░░░░░░░░░░░   23.59 % 
+TypeScript               30 mins             ██████░░░░░░░░░░░░░░░░░░░   23.59 % 
+JavaScript               14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
+sh                       10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
 
 🔥 Editors: 
-VS Code                  55 mins             ██████████████░░░░░░░░░░░   54.21 % 
-Codex Vscode             30 mins             ███████░░░░░░░░░░░░░░░░░░   29.82 % 
-Zsh                      10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
-Claude Code              5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+VS Code                  50 mins             ██████████░░░░░░░░░░░░░░░   38.66 % 
+Claude Code              38 mins             ███████░░░░░░░░░░░░░░░░░░   29.59 % 
+Codex Vscode             30 mins             ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
+Zsh                      10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
 
 🐱‍💻 Projects: 
-Purple Mode 55           44 mins             ███████████░░░░░░░░░░░░░░   43.65 % 
-amplehelp                36 mins             █████████░░░░░░░░░░░░░░░░   35.62 % 
-Untitled (Workspace)     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-Solitary Dawn 45         5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
-webhooks                 4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
+Purple Mode 55           46 mins             █████████░░░░░░░░░░░░░░░░   36.19 % 
+Solitary Dawn 45         37 mins             ███████░░░░░░░░░░░░░░░░░░   29.07 % 
+amplehelp                36 mins             ███████░░░░░░░░░░░░░░░░░░   28.22 % 
+webhooks                 4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+Odd Night 57             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
 
 💻 Operating System: 
-Mac                      1 hr 42 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
