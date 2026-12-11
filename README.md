@@ -19,27 +19,27 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-TypeScript               45 mins             ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-PowerShell               32 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
-HTML                     26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-SQL                      19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
-JavaScript               19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
+YAML                     58 mins             █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
+Other                    54 mins             █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
+TypeScript               45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
+PowerShell               32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+HTML                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
 
 🔥 Editors: 
-VS Code                  1 hr 22 mins        ██████████░░░░░░░░░░░░░░░   40.64 % 
-Claude Code              1 hr 19 mins        ██████████░░░░░░░░░░░░░░░   39.18 % 
-Codex Vscode             30 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
-Zsh                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
+Claude Code              2 hrs 53 mins       ██████████████░░░░░░░░░░░   57.55 % 
+VS Code                  1 hr 25 mins        ███████░░░░░░░░░░░░░░░░░░   28.32 % 
+Codex Vscode             32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
+Zsh                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
 
 🐱‍💻 Projects: 
-Solitary Dawn 45         47 mins             ██████░░░░░░░░░░░░░░░░░░░   23.22 % 
-Purple Mode 55           46 mins             ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
-web-bot-auth-signer      42 mins             █████░░░░░░░░░░░░░░░░░░░░   21.08 % 
-amplehelp                36 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
-sre-ops-quickbase-tools  14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+Odd Night 57             52 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
+web-bot-auth-signer      48 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
+Solitary Dawn 45         47 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.68 % 
+Wispy Theory 26          44 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+amplehelp                36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
 
 💻 Operating System: 
-Mac                      3 hrs 23 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
