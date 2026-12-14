@@ -19,35 +19,35 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Other                    1 hr 29 mins        ███████░░░░░░░░░░░░░░░░░░   26.24 % 
-YAML                     58 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
-TypeScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-PowerShell               32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-HTML                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
+Other                    4 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   33.71 % 
+YAML                     2 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
+TypeScript               1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
+sh                       59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
+Vue                      45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 28 mins       ███████████████░░░░░░░░░░   61.03 % 
-VS Code                  1 hr 30 mins        ███████░░░░░░░░░░░░░░░░░░   26.51 % 
-Codex Vscode             32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.39 % 
-Zsh                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+Claude Code              4 hrs 53 mins       █████████░░░░░░░░░░░░░░░░   36.55 % 
+Codex Vscode             4 hrs 38 mins       █████████░░░░░░░░░░░░░░░░   34.61 % 
+VS Code                  2 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
+Zsh                      1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
 
 🐱‍💻 Projects: 
-Odd Night 57             54 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
-web-bot-auth-signer      53 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
-Solitary Dawn 45         47 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
-Wispy Theory 26          44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Holy Bush 86             37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+mtls-control-plane       5 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   38.92 % 
+in-x20                   1 hr 44 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+croeser                  1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+Odd Night 57             54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+web-bot-auth-signer      53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
 
 💻 Operating System: 
-Mac                      5 hrs 41 mins       █████████████████████████   100.00 % 
+Mac                      13 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
 JavaScript               22 repos            ██████░░░░░░░░░░░░░░░░░░░   25.58 % 
-TypeScript               18 repos            █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
-Vue                      7 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
+TypeScript               19 repos            ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
+Vue                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
 Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
 HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 ```
