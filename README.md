@@ -19,27 +19,27 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Vue                      4 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
-Other                    4 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-TypeScript               3 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
-sh                       2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
-YAML                     2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+Vue                      4 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+Other                    3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
+TypeScript               3 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
+sh                       2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+YAML                     2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
 
 🔥 Editors: 
-Codex Vscode             7 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   32.61 % 
-VS Code                  6 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   27.51 % 
-Claude Code              5 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
-Zsh                      3 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
+Codex Vscode             7 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   32.99 % 
+VS Code                  6 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   27.76 % 
+Claude Code              4 hrs 58 mins       █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+Zsh                      3 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.42 % 
 
 🐱‍💻 Projects: 
-mtls-control-plane       11 hrs 47 mins      █████████████░░░░░░░░░░░░   51.12 % 
-Dark Glade 43            5 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
-croeser                  1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
-in-x20                   1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-Wispy Theory 26          28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+mtls-control-plane       11 hrs 47 mins      █████████████░░░░░░░░░░░░   51.72 % 
+Dark Glade 43            5 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   23.07 % 
+croeser                  1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
+in-x20                   1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+Wispy Theory 26          28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 
 💻 Operating System: 
-Mac                      23 hrs 4 mins       █████████████████████████   100.00 % 
+Mac                      22 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
