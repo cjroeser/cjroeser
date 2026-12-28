@@ -19,25 +19,24 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Other                    1 hr 14 mins        ██████████░░░░░░░░░░░░░░░   39.94 % 
-Markdown                 1 hr 2 mins         ████████░░░░░░░░░░░░░░░░░   33.54 % 
-JSON                     21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
-JavaScript               16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-HTML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+JSON                     21 mins             ███████░░░░░░░░░░░░░░░░░░   29.04 % 
+Other                    18 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
+Markdown                 17 mins             ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
+HTML                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+JavaScript               5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 16 mins       ██████████████████░░░░░░░   73.19 % 
-VS Code                  49 mins             ███████░░░░░░░░░░░░░░░░░░   26.81 % 
+VS Code                  49 mins             █████████████████░░░░░░░░   66.74 % 
+Claude Code              24 mins             ████████░░░░░░░░░░░░░░░░░   33.26 % 
 
 🐱‍💻 Projects: 
-Unknown Project          49 mins             ███████░░░░░░░░░░░░░░░░░░   26.81 % 
-qb_full                  41 mins             ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-sre-findings             35 mins             █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
-Solitary Dawn 45         28 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
-_analysis                24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+Unknown Project          49 mins             █████████████████░░░░░░░░   66.74 % 
+Solitary Dawn 45         18 mins             ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
+qb_full                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+sre-findings             2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 
 💻 Operating System: 
-Mac                      3 hrs 6 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 14 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
