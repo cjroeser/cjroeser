@@ -19,24 +19,23 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-JSON                     21 mins             ███████░░░░░░░░░░░░░░░░░░   29.04 % 
-Other                    18 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
-Markdown                 17 mins             ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
-HTML                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-JavaScript               5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
+Other                    18 mins             ████████░░░░░░░░░░░░░░░░░   30.83 % 
+Markdown                 17 mins             ███████░░░░░░░░░░░░░░░░░░   29.72 % 
+HTML                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
+JSON                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
+Text                     5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
 
 🔥 Editors: 
-VS Code                  49 mins             █████████████████░░░░░░░░   66.74 % 
-Claude Code              24 mins             ████████░░░░░░░░░░░░░░░░░   33.26 % 
+VS Code                  41 mins             █████████████████░░░░░░░░   69.17 % 
+Claude Code              18 mins             ████████░░░░░░░░░░░░░░░░░   30.83 % 
 
 🐱‍💻 Projects: 
-Unknown Project          49 mins             █████████████████░░░░░░░░   66.74 % 
-Solitary Dawn 45         18 mins             ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
-qb_full                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
-sre-findings             2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+Unknown Project          34 mins             ███████████████░░░░░░░░░░   58.55 % 
+Solitary Dawn 45         18 mins             ████████░░░░░░░░░░░░░░░░░   30.83 % 
+webhooks                 6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
 
 💻 Operating System: 
-Mac                      1 hr 14 mins        █████████████████████████   100.00 % 
+Mac                      59 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
