@@ -19,24 +19,22 @@ Hi! My name is Carter Roeser. I'm currently building:
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Other                    18 mins             ███████░░░░░░░░░░░░░░░░░░   27.70 % 
-Markdown                 17 mins             ███████░░░░░░░░░░░░░░░░░░   26.70 % 
-HTML                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-JSON                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-INI                      6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
+INI                      10 mins             ███████████░░░░░░░░░░░░░░   44.92 % 
+JSON                     7 mins              ████████░░░░░░░░░░░░░░░░░   32.39 % 
+Text                     5 mins              █████░░░░░░░░░░░░░░░░░░░░   20.77 % 
+Java                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 
 🔥 Editors: 
-VS Code                  47 mins             ██████████████████░░░░░░░   71.60 % 
-Claude Code              18 mins             ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+VS Code                  23 mins             █████████████████████████   98.08 % 
+Claude Code              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 
 🐱‍💻 Projects: 
-Unknown Project          41 mins             ████████████████░░░░░░░░░   62.06 % 
-Solitary Dawn 45         18 mins             ███████░░░░░░░░░░░░░░░░░░   27.70 % 
-webhooks                 6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 % 
-Old Sky 3                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+Unknown Project          17 mins             ██████████████████░░░░░░░   72.08 % 
+webhooks                 6 mins              ███████░░░░░░░░░░░░░░░░░░   26.01 % 
+Old Sky 3                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 
 💻 Operating System: 
-Mac                      1 hr 6 mins         █████████████████████████   100.00 % 
+Mac                      24 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
